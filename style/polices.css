@@ -1,0 +1,4 @@
+/* Polices Bodoni Moda et Lato (licence : assets/polices/LICENCES.txt) */
+@font-face { font-family: "Bodoni Moda"; font-weight: 400; font-display: swap; src: url("../assets/polices/bodoni-moda-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Lato"; font-weight: 400; font-display: swap; src: url("../assets/polices/lato-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Lato"; font-weight: 700; font-display: swap; src: url("../assets/polices/lato-latin-700-normal.woff2") format("woff2"); }

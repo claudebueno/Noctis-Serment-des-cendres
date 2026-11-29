@@ -1,0 +1,15 @@
+/* Panneaux : pause, règles, mort, victoire */
+.panel { position: absolute; inset: 0; display: flex; overflow: auto; background: rgba(5, 9, 15, .84); padding: 16px; z-index: 3; }
+.panel-box { margin: auto; width: min(480px, 100%); display: flex; flex-direction: column; gap: 14px; padding: clamp(18px, 4cqmin, 30px); background: var(--night); border: 1px solid #77735a; text-align: center; }
+.panel-kicker { font-size: 11px; text-transform: uppercase; letter-spacing: .22em; color: var(--muted); }
+.panel h2 { font-family: var(--display); font-weight: 400; font-size: clamp(24px, 7cqmin, 38px); letter-spacing: .04em; text-wrap: balance; }
+#panel-body { display: flex; flex-direction: column; gap: 10px; font-size: 14px; line-height: 1.6; color: #cfd3d1; }
+#panel-body:empty, .panel-kicker:empty { display: none; }
+#panel-body dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 5px 16px; text-align: left; }
+#panel-body dt { color: var(--gold); white-space: nowrap; }
+#panel-body dd { margin: 0; }
+#panel-body ul { margin: 0; padding-left: 18px; text-align: left; }
+#panel-body h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .16em; color: var(--gold); text-align: left; margin-top: 6px; }
+.panel-actions { display: flex; flex-direction: column; gap: 8px; }
+.panel-actions button { min-height: 44px; border: 1px solid #77735a; color: var(--gold-hi); padding: 6px 16px; }
+.panel-actions button:first-child { background: var(--gold); border-color: var(--gold-hi); color: #191b1c; }
