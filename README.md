@@ -4,7 +4,7 @@
 
 ![Noctis : Le serment des cendres](Noctis-Serment-des-cendres-home.png)
 
-Valombre, 1476 : le matin ne vient plus. Vous êtes le **Veilleur**, et vous seul pouvez traverser la nuit pour le ramener. Noctis est une aventure solo d’action et de plateforme en 2D, dans une atmosphère gothique de pierres froides, de brasiers et de cloches.
+**Valombre, 1476** : le matin ne vient plus. Vous êtes le **Veilleur**, et vous seul pouvez traverser la nuit pour le ramener. Noctis est une aventure solo d’action et de plateforme en 2D, dans une atmosphère gothique de pierres froides, de brasiers et de cloches.
 
 ## Votre quête
 
