@@ -1,0 +1,61 @@
+// Parcours « La Nef des murmures »
+// Données seules : coordonnées en unités de jeu, l'axe y descend (sol principal à y = 380).
+export default {
+  zone: { id: 'nef', de: 3500, nom: 'La Nef des murmures' },
+  sols: [
+    { id: 'nef.sol-1', de: 4500, a: 5300 },
+    { id: 'nef.sol-2', de: 5430, a: 6000 },
+    { id: 'nef.sol-3', de: 6420, a: 8800 },
+  ],
+  plateformes: [
+    { id: 'nef.p1', x: 3720, y: 300, w: 130 },
+    { id: 'nef.p2', x: 3900, y: 225, w: 120 },
+    { id: 'nef.p3', x: 4620, y: 150, w: 130 },
+    { id: 'nef.p4', x: 4840, y: 225, w: 130 },
+    { id: 'nef.p5', x: 5050, y: 300, w: 120 },
+    { id: 'nef.p6', x: 5620, y: 300, w: 140 },
+    { id: 'nef.p7', x: 5800, y: 225, w: 110 },
+    { id: 'nef.p8', x: 6580, y: 300, w: 140 },
+    { id: 'nef.p9', x: 6780, y: 225, w: 130 },
+    { id: 'nef.p10', x: 6980, y: 150, w: 140 },
+  ],
+  rouages: [
+    { id: 'nef.m1', zone: 'nef', x1: 4125, x2: 4375, y1: 342, y2: 342, w: 100, speed: 1.25, phase: 0 },
+    { id: 'nef.m2', zone: 'nef', x1: 6015, x2: 6130, y1: 340, y2: 340, w: 90, speed: 1.5, phase: 0 },
+    { id: 'nef.m3', zone: 'nef', x1: 6200, x2: 6315, y1: 322, y2: 322, w: 90, speed: 1.5, phase: Math.PI },
+  ],
+  points: [
+    { id: 'brasier.nef', x: 3560, y: 380, activation: 'toucher', dagues: 10, duree: 2.6, etiquette: 'LE BRASIER' },
+    { id: 'brasier.choeur', x: 5490, y: 380, activation: 'toucher', dagues: 10, duree: 2.6, etiquette: 'LE BRASIER' },
+  ],
+  objets: [
+    { id: 'potion.3', genre: 'potion', x: 3950, y: 207 },
+    { id: 'potion.4', genre: 'potion', x: 5230, y: 362 },
+    { id: 'potion.5', genre: 'potion', x: 6850, y: 362 },
+    { id: 'relique.sablier', genre: 'relique', x: 4685, y: 122, nom: 'Le Sablier fêlé', don: 'l’esquive revient plus vite', pouvoir: 'sablier' },
+    { id: 'relique.braise', genre: 'relique', x: 7050, y: 122, nom: 'La Braise du serment', don: 'vos coups brûlent deux fois plus fort', pouvoir: 'braise' },
+  ],
+  chandeliers: [
+    { id: 'nef.chandelier-1', x: 3780, y: 300, contenu: 'dague' },
+    { id: 'nef.chandelier-2', x: 4580, y: 380, contenu: 'coeur' },
+    { id: 'nef.chandelier-3', x: 4900, y: 380, contenu: 'dague' },
+    { id: 'nef.chandelier-4', x: 5690, y: 300, contenu: 'dague' },
+    { id: 'nef.chandelier-5', x: 5960, y: 380, contenu: 'ame' },
+    { id: 'nef.chandelier-6', x: 6500, y: 380, contenu: 'dague' },
+    { id: 'nef.chandelier-7', x: 6900, y: 380, contenu: 'coeur' },
+  ],
+  ennemis: [
+    { id: 'nef.ennemi-1', type: 'spectre', x: 3940, y: 270 },
+    { id: 'nef.ennemi-2', type: 'squelette', x: 3860, y: 380, lanceur: true },
+    { id: 'nef.ennemi-3', type: 'squelette', x: 4740, y: 380, lanceur: true },
+    { id: 'nef.ennemi-4', type: 'spectre', x: 4960, y: 190 },
+    { id: 'nef.ennemi-5', type: 'gargouille', x: 5200, y: 380 },
+    { id: 'nef.ennemi-6', type: 'chauve-souris', x: 5370, y: 230 },
+    { id: 'nef.ennemi-7', type: 'squelette', x: 5760, y: 380, lanceur: true },
+    { id: 'nef.ennemi-8', type: 'gargouille', x: 5930, y: 380 },
+    { id: 'nef.ennemi-9', type: 'chauve-souris', x: 6220, y: 200 },
+    { id: 'nef.ennemi-10', type: 'spectre', x: 6620, y: 230 },
+    { id: 'nef.ennemi-11', type: 'squelette', x: 6720, y: 380, lanceur: true },
+    { id: 'nef.ennemi-12', type: 'gargouille', x: 6960, y: 380 },
+  ],
+};
