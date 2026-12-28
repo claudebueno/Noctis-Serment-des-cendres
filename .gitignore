@@ -1,0 +1,4 @@
+# Fichiers système macOS
+.DS_Store
+# Fichier ide
+.idea/
