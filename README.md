@@ -25,7 +25,7 @@ Mais la nuit n’a pas dit son dernier mot : au loin, un glas vous appelle vers 
 
 ## Jouer
 
-Ouvrez `index.html` dans un navigateur récent. Le jeu tient dans ce fichier et se lance sans installation ni compte.
+Téléchargez tout le dossier, puis ouvrez `index.html` dans un navigateur récent. Le jeu se lance sans installation ni compte. Gardez les dossiers `style/`, `assets/` et `dist/` à côté d’`index.html`.
 
 Depuis le titre, choisissez votre porte :
 
@@ -58,7 +58,32 @@ Des boutons dédiés permettent de courir, sauter, frapper, lancer et esquiver, 
 
 ## Mettre le jeu en ligne
 
-Copiez les fichiers de l’archive `noctis-web.zip`, une fois décompressée, chez un hébergeur de sites statiques. Gardez `index.html`, `favicon.svg`, `apple-touch-icon.png` et `licences-polices.txt` dans le même dossier.
+Copiez chez un hébergeur de sites statiques, en conservant leur arborescence :
+
+- `index.html`
+- `style/`
+- `assets/`
+- `dist/`
+
+Le dépôt contient aussi un workflow GitHub Actions (`.github/workflows/static.yml`) qui publie le site sur GitHub Pages à chaque envoi sur la branche `main`.
+
+## Développer
+
+| Dossier | Contenu |
+|---|---|
+| `src/moteur/` | Boucle, caméra, entrées, son, sauvegarde |
+| `src/gameplay/` | Héros, ennemis, boss, objets, mécanismes |
+| `src/contenu/` | Actes, parcours, décors, quêtes et textes |
+| `src/interface/` | Titre, affichage, commandes clavier et tactiles |
+| `style/` | Feuilles de style |
+| `assets/` | Icônes et polices |
+| `dist/` | `noctis.js`, le fichier chargé par `index.html` |
+
+`index.html` charge `dist/noctis.js` et non les fichiers de `src/`. Après une modification du code, régénérez-le depuis la racine du projet (Node.js requis) :
+
+```bash
+npx esbuild src/main.js --bundle --format=iife --charset=utf8 --outfile=dist/noctis.js
+```
 
 ## Informations
 
@@ -75,7 +100,7 @@ La sauvegarde dépend de l’adresse et du navigateur utilisés : elle ne suit p
 
 ## Crédits
 
-Polices Bodoni Moda et Lato, sous licence SIL Open Font License 1.1 (voir `licences-polices.txt`).
+Polices Bodoni Moda et Lato, sous licence SIL Open Font License 1.1 (voir [`assets/polices/LICENCES.txt`](assets/polices/LICENCES.txt)).
 
 ---
 
